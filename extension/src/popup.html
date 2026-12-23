@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecretShield Web Guard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-shell">
+    <div class="top-accent"></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon-32.png" alt="SecretShield Web Guard" class="brand-icon" width="28" height="28" />
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 id="brandTitle">SecretShield Web Guard</h1>
+            <span class="version-pill">v1.0.0</span>
+          </div>
+          <p class="brand-sub" id="brandSub">100% Offline AI Paste Protection</p>
+        </div>
+      </div>
+      <button type="button" id="langToggle" class="lang-btn" title="Switch EN / 中文">中文</button>
+    </header>
+
+    <!-- Status + Local Counter Hero -->
+    <section class="status-card" id="statusCard">
+      <div class="status-row">
+        <div class="status-indicator">
+          <span class="status-dot" id="statusDot"></span>
+          <span class="status-label" id="statusLabel">Protection Active</span>
+        </div>
+        <span class="offline-tag" id="offlineTag">Zero Network</span>
+      </div>
+
+      <div class="counter-box">
+        <div class="counter-left">
+          <span class="counter-value" id="blockedCount">0</span>
+          <span class="counter-desc" id="blockedLabel">Secrets blocked locally</span>
+        </div>
+        <button type="button" id="resetCountBtn" class="reset-btn">Reset</button>
+      </div>
+
+      <div class="sites-strip" aria-label="Protected AI Platforms">
+        <span class="site-pill">ChatGPT</span>
+        <span class="site-pill">Claude</span>
+        <span class="site-pill">DeepSeek</span>
+        <span class="site-pill">Kimi</span>
+        <span class="site-pill">Gemini</span>
+        <span class="site-pill">Doubao</span>
+        <span class="site-pill">Tongyi</span>
+      </div>
+    </section>
+
+    <!-- Toggle Switches -->
+    <section class="toggles-card">
+      <label class="toggle-row" for="toggleEnabled">
+        <div class="toggle-info">
+          <span class="toggle-title" id="enabledTitle">Paste Guard Active</span>
+          <span class="toggle-hint" id="enabledHint">Intercept secrets before pasting into AI chats</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="toggleEnabled" checked />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="toggle-row" for="toggleAutoRedact">
+        <div class="toggle-info">
+          <span class="toggle-title" id="autoRedactTitle">Auto-Redact Mode</span>
+          <span class="toggle-hint" id="autoRedactHint">Silently replace secrets on paste without prompt</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="toggleAutoRedact" />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="toggle-row" for="toggleDetectPii">
+        <div class="toggle-info">
+          <span class="toggle-title" id="detectPiiTitle">Detect PII (Phone &amp; Email)</span>
+          <span class="toggle-hint" id="detectPiiHint">Catch +86/Intl phone numbers &amp; email addresses</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="toggleDetectPii" checked />
+          <span class="slider"></span>
+        </span>
+      </label>
+    </section>
+
+    <!-- Interactive Quick Mini-Redactor -->
+    <section class="redactor-card">
+      <div class="redactor-head">
+        <span class="redactor-title" id="redactorTitle">Quick Offline Mini-Redactor</span>
+        <span class="scan-pill clean" id="scanPill">Clean</span>
+      </div>
+      <textarea
+        id="redactorInput"
+        class="redactor-input"
+        rows="3"
+        spellcheck="false"
+        placeholder="Paste API key, .env, or +86 phone to test offline redaction..."
+      ></textarea>
+      <div class="redactor-actions">
+        <button type="button" id="redactBtn" class="btn btn-primary">Redact Now</button>
+        <button type="button" id="copySafeBtn" class="btn btn-secondary">Copy Safe</button>
+        <button type="button" id="clearBtn" class="btn btn-ghost">Clear</button>
+      </div>
+    </section>
+
+    <!-- Suite Links -->
+    <footer class="footer">
+      <div class="links-grid">
+        <a
+          id="linkVscode"
+          class="ext-link"
+          href="https://shah-limon.github.io/devcrypto-hub/secretshield/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-kicker" id="vscodeKicker">IDE Extension</span>
+          <span class="link-label" id="vscodeLabel">VS Code / Cursor .vsix ↗</span>
+        </a>
+        <a
+          id="linkAfdian"
+          class="ext-link ext-link-accent"
+          href="https://afdian.com/a/aiefficiencylab"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-kicker" id="afdianKicker">Pro Toolkit</span>
+          <span class="link-label" id="afdianLabel">Afdian Pro Suite ↗</span>
+        </a>
+      </div>
+      <div class="privacy-foot" id="privacyFoot">
+        12 built-in rules · Zero telemetry · Never leaves your browser
+      </div>
+    </footer>
+  </div>
+
+  <script src="detector.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "secretshield-web-guard",
+  "version": "1.0.0",
+  "description": "100% offline Manifest V3 browser extension that stops accidental leaks of API keys, DB passwords, phone numbers, emails, and EVM private keys into ChatGPT, Claude, DeepSeek, Kimi, Gemini, Doubao, and Tongyi Qianwen.",
+  "license": "MIT",
+  "author": "SecretShield Dev",
+  "homepage": "https://shah-limon.github.io/devcrypto-hub/secretshield/",
+  "scripts": {
+    "test": "node --test test/extension.test.mjs",
+    "test:e2e": "node test/playwright_e2e.mjs",
+    "icons": "python3 scripts/generate_icons.py",
+    "package": "node scripts/package_zip.mjs"
+  },
+  "keywords": [
+    "chrome-extension",
+    "edge-addon",
+    "manifest-v3",
+    "privacy",
+    "secret-scanner",
+    "pii-redaction",
+    "chatgpt",
+    "claude",
+    "deepseek",
+    "kimi",
+    "gemini",
+    "offline"
+  ]
+}
