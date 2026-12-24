@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "description": "100% offline paste guard stopping API key, password, phone & private key leaks into ChatGPT, Claude, DeepSeek, Kimi & Gemini.",
   "author": "SecretShield Dev",
-  "homepage_url": "https://shah-limon.github.io/devcrypto-hub/secretshield/",
+  "homepage_url": "https://amaduescs.github.io/devcrypto-hub/secretshield/",
   "minimum_chrome_version": "109",
   "permissions": [
     "storage"

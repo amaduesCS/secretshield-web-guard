@@ -140,4 +140,4 @@ SecretShield Web Guard 是一款 100% 纯离线、零网络请求的 Manifest V3
 - **Local-Only Processing**: All secret/PII pattern detection and text redaction execute 100% locally inside the user's browser memory. Pasted text never leaves the device.
 - **Local Storage Only**: User preferences (protection toggle, auto-redact toggle, PII detection toggle, UI language) and a numeric counter of locally blocked secrets are stored strictly on-device via `chrome.storage.local`.
 - **Network Requests**: Zero. The extension makes no outbound HTTP/HTTPS, WebSocket, or beacon requests.
-- **Contact**: Support & bug reports via GitHub Issues (`https://shah-limon.github.io/devcrypto-hub/secretshield/`).
+- **Contact**: Support & bug reports via GitHub Issues (`https://amaduescs.github.io/devcrypto-hub/secretshield/`).

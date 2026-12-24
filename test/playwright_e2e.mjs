@@ -484,7 +484,7 @@ async function run() {
     assert.equal(await popupPage.textContent('#blockedCount'), '14');
     assert.equal(
       await popupPage.getAttribute('#linkVscode', 'href'),
-      'https://shah-limon.github.io/devcrypto-hub/secretshield/'
+      'https://amaduescs.github.io/devcrypto-hub/secretshield/'
     );
     assert.equal(
       await popupPage.getAttribute('#linkAfdian', 'href'),

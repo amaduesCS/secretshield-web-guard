@@ -4,7 +4,7 @@
   "description": "100% offline Manifest V3 browser extension that stops accidental leaks of API keys, DB passwords, phone numbers, emails, and EVM private keys into ChatGPT, Claude, DeepSeek, Kimi, Gemini, Doubao, and Tongyi Qianwen.",
   "license": "MIT",
   "author": "SecretShield Dev",
-  "homepage": "https://shah-limon.github.io/devcrypto-hub/secretshield/",
+  "homepage": "https://amaduescs.github.io/devcrypto-hub/secretshield/",
   "scripts": {
     "test": "node --test test/extension.test.mjs",
     "test:e2e": "node test/playwright_e2e.mjs",

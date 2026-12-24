@@ -63,7 +63,7 @@
 
 ## Companion Tools
 
-- **VS Code / Cursor / Windsurf `.vsix` Suite & Online Zero-Network Sandbox**: https://shah-limon.github.io/devcrypto-hub/secretshield/
+- **VS Code / Cursor / Windsurf `.vsix` Suite & Online Zero-Network Sandbox**: https://amaduescs.github.io/devcrypto-hub/secretshield/
 - **Afdian Pro Toolkit (爱发电 Pro 套件)**: https://afdian.com/a/aiefficiencylab
 
 ---

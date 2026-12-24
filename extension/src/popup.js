@@ -190,8 +190,8 @@
 
     // Update VS Code / web sandbox link with language param for CN convenience
     $('linkVscode').href = isZh
-      ? 'https://shah-limon.github.io/devcrypto-hub/secretshield/?lang=zh'
-      : 'https://shah-limon.github.io/devcrypto-hub/secretshield/';
+      ? 'https://amaduescs.github.io/devcrypto-hub/secretshield/?lang=zh'
+      : 'https://amaduescs.github.io/devcrypto-hub/secretshield/';
 
     updateScanBadge();
   }
